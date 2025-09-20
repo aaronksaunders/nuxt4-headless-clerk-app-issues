@@ -39,3 +39,12 @@ This project demonstrates two critical issues with `@clerk/nuxt` when using `cle
 **Actual**: Control components fail, SSR requires manual cookie setting
 
 This demonstrates that the headless variant breaks core functionality.
+
+## Author
+
+Created by Aaron K. Saunders
+
+- 🎥 [YouTube Channel](https://www.youtube.com/channel/UCMCcqbJpyL3LAv3PJeYz2bg/)
+- 🐦 [Twitter](https://x.com/aaronksaunders)
+- 💼 [LinkedIn](https://www.linkedin.com/in/aaronksaunders/)
+- 🌐 [GitHub](https://github.com/aaronksaunders)
